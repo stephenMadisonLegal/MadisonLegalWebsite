@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
 import { Button } from './button';
+import { Link } from 'react-router-dom';
 
 const ScrollExpandMedia = ({
   mediaType = 'image',
@@ -139,7 +140,7 @@ const ScrollExpandMedia = ({
               alt='Background'
               className='w-full h-full object-cover object-center'
             />
-            <div className='absolute inset-0 bg-blue-900/60' />
+            <div className='absolute inset-0 bg-blue-900/30' />
           </motion.div>
 
           <div className='container mx-auto flex flex-col items-center justify-start relative z-10'>
@@ -193,19 +194,46 @@ const ScrollExpandMedia = ({
               <div
                 className={`flex items-center justify-center text-center gap-4 w-full relative z-10 transition-none flex-col`}
               >
-                <div className="flex flex-col items-center space-y-4 mb-8">
-                  <motion.h2
-                    className='text-5xl md:text-7xl lg:text-[100px] font-extrabold text-white transition-none drop-shadow-2xl tracking-tight leading-none leading-none'
+                <div className="flex flex-col items-center mb-8 relative h-64 justify-start">
+                  <motion.div
+                    className="flex flex-col items-center z-10"
                     style={{ transform: `scale(${1 + scrollProgress * 0.2}) translateY(-${scrollProgress * 10}vh)` }}
                   >
-                    MadisonLegal
-                  </motion.h2>
-                  <motion.p
-                    className='text-xl md:text-2xl text-blue-100 font-medium tracking-wide drop-shadow-md max-w-2xl px-4'
-                    style={{ opacity: 1 - scrollProgress * 1.5 }}
+                    <h2 className='text-5xl md:text-7xl lg:text-[100px] font-extrabold text-white drop-shadow-2xl tracking-tight leading-none'>
+                      MadisonLegal
+                    </h2>
+                    
+                    {/* The Book a Demo button that fades in while translating with the title */}
+                    <div className="absolute top-[100%] mt-12 md:mt-16 w-full flex justify-center">
+                      <motion.div
+                        className="pointer-events-auto"
+                        style={{ 
+                          opacity: Math.min(scrollProgress * 3, 1),
+                          display: scrollProgress === 0 ? 'none' : 'block'
+                        }}
+                      >
+                        <Link to="/book-a-demo">
+                          <Button className="bg-gradient-to-br from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold px-10 py-6 rounded-lg text-lg shadow-2xl shadow-purple-500/30 hover:shadow-purple-500/50 transition-all cursor-pointer border-none">
+                             Book a Demo
+                          </Button>
+                        </Link>
+                      </motion.div>
+                    </div>
+                  </motion.div>
+                  
+                  {/* The subtitle that fades out */}
+                  <motion.div 
+                    className="absolute top-20 md:top-24 lg:top-32 w-full flex justify-center z-0"
+                    style={{ 
+                      opacity: Math.max(0, 1 - scrollProgress * 3), 
+                      pointerEvents: scrollProgress > 0.1 ? 'none' : 'auto',
+                      transform: `translateY(-${scrollProgress * 2}vh)`
+                    }}
                   >
-                    Boosting Efficiency, Saving Time through Automation Powered by AI for Law
-                  </motion.p>
+                    <p className='text-xl md:text-2xl text-blue-100 font-medium tracking-wide drop-shadow-md max-w-2xl px-4 mt-4'>
+                      Boosting Efficiency, Saving Time through Automation Powered by AI for Law
+                    </p>
+                  </motion.div>
                 </div>
               </div>
             </div>

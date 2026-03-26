@@ -8,7 +8,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "./card";
 export default function RadialOrbitalTimeline({ timelineData }) {
   const [expandedItems, setExpandedItems] = useState({});
   const [viewMode, setViewMode] = useState("orbital");
-  const [rotationAngle, setRotationAngle] = useState(0);
+  const [rotationAngle, setRotationAngle] = useState(270);
   const [autoRotate, setAutoRotate] = useState(true);
   const [pulseEffect, setPulseEffect] = useState({});
   const [centerOffset, setCenterOffset] = useState({ x: 0, y: 0 });
@@ -115,12 +115,17 @@ export default function RadialOrbitalTimeline({ timelineData }) {
       ref={containerRef}
       onClick={handleContainerClick}
     >
-      <div className="absolute top-10 text-center z-10">
-        <h2 className="text-4xl font-extrabold text-blue-950 mb-4 tracking-tight">How Automation Works</h2>
-        <p className="text-lg text-slate-600 max-w-2xl mx-auto">Our proven methodology from initial consultation to continuous improvement</p>
+      <div className="absolute top-10 text-center z-10 w-full px-6">
+        <span className="inline-block px-4 py-1.5 mb-6 text-sm font-semibold rounded-full border border-blue-200 bg-white text-blue-700 shadow-sm">
+          Methodology
+        </span>
+        <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">How Automation Works</h2>
+        <p className="text-xl text-slate-600 font-medium max-w-2xl mx-auto">
+          A proven, structured approach to modernizing your law firm.
+        </p>
       </div>
       
-      <div className="relative w-full max-w-5xl h-[700px] mt-10 flex items-center justify-center">
+      <div className="relative w-full max-w-5xl h-[700px] mt-24 flex items-center justify-center">
         <div
           className="absolute w-full h-full flex items-center justify-center"
           ref={orbitRef}

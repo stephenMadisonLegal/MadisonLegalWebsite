@@ -1,16 +1,34 @@
-# React + Vite
+# MadisonLegal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+MadisonLegal provides AI-driven n8n workflow automation for law firms, enabling them to save time and money while creating more opportunities for growth.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This repository contains the front-end landing page and associated content for MadisonLegal. It is built using:
+- **React**: For UI components.
+- **Vite**: For fast development and bundling.
+- **Tailwind CSS**: For styling and responsive design.
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. Check out the repository.
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the local development server:
+   ```bash
+   npm run dev
+   ```
+4. Build for production:
+   ```bash
+   npm run build
+   ```
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Scroll-Expansion Hero Section**: A dynamic entry point for users.
+- **Interactive "How Automation Works" Timeline**: Explains the n8n automation process visually.
+- **Meet the Founders**: Biographies of the leadership team (Milan & Stephen Giang).
+- **Contact Form**: Easy way for potential clients to get in touch.
+- **Legal Documentation**: Fully integrated Terms & Conditions and Privacy Policy.

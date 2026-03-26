@@ -14,7 +14,7 @@ export function ContactCard({
   return (
     <div
       className={cn(
-        'bg-white border relative grid h-full w-full shadow-2xl rounded-xl overflow-hidden md:grid-cols-2 lg:grid-cols-3',
+        'bg-white border relative grid h-full w-full shadow-2xl rounded-xl overflow-hidden md:grid-cols-2',
         className,
       )}
       {...props}
@@ -23,7 +23,7 @@ export function ContactCard({
       <PlusIcon className="absolute -top-3 -right-3 h-6 w-6 text-slate-300" />
       <PlusIcon className="absolute -bottom-3 -left-3 h-6 w-6 text-slate-300" />
       <PlusIcon className="absolute -right-3 -bottom-3 h-6 w-6 text-slate-300" />
-      <div className="flex flex-col justify-between lg:col-span-2">
+      <div className="flex flex-col justify-between md:col-span-1">
         <div className="relative h-full space-y-4 px-6 py-10 md:p-12">
           <h1 className="text-4xl font-extrabold md:text-5xl lg:text-6xl text-slate-900 tracking-tight">
             {title}
