@@ -1,13 +1,48 @@
-import React from "react";
+import React, { useState } from "react";
 import { ContactCard } from "@/components/ui/contact-card";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Mail, MapPin, Phone } from "lucide-react";
 
 export default function BookADemo() {
-  const handleContactSubmit = (e) => {
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [error, setError] = useState(null);
+
+  const handleContactSubmit = async (e) => {
     e.preventDefault();
-    alert("Webhook integration coming soon!");
+    setIsSubmitting(true);
+    setError(null);
+    setIsSubmitted(false);
+
+    const formData = {
+      "first-name": e.target["first-name"].value,
+      "last-name": e.target["last-name"].value,
+      "email": e.target.email.value,
+      "company": e.target.company.value,
+      "company-size": e.target["company-size"].value,
+    };
+
+    try {
+      const response = await fetch("https://n8n.stepheng753.com/webhook/madisonlegal-contact", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      });
+
+      if (response.ok) {
+        setIsSubmitted(true);
+        e.target.reset();
+      } else {
+        setError("Failed to submit request. Please try again.");
+      }
+    } catch (err) {
+      setError("An error occurred. Please try again later.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -56,8 +91,20 @@ export default function BookADemo() {
               </div>
             </div>
 
-            <Button type="submit" size="lg" className="h-14 mt-4 bg-gradient-to-br from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 border-none text-white text-lg font-bold shadow-xl shadow-purple-500/30 hover:shadow-2xl hover:shadow-purple-500/50 transition-all">
-              Book a Demo
+            {isSubmitted && (
+              <div className="p-4 text-sm font-semibold text-green-800 rounded-lg bg-green-50 border border-green-200 shadow-sm animate-fade-in text-center mt-2">
+                Thank you! Your demo request has been received. We will be in touch shortly.
+              </div>
+            )}
+            
+            {error && (
+              <div className="p-4 text-sm font-semibold text-red-800 rounded-lg bg-red-50 border border-red-200 shadow-sm text-center mt-2">
+                {error}
+              </div>
+            )}
+
+            <Button disabled={isSubmitting} type="submit" size="lg" className="h-14 mt-4 bg-gradient-to-br from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 border-none text-white text-lg font-bold shadow-xl shadow-purple-500/30 hover:shadow-2xl hover:shadow-purple-500/50 transition-all">
+              {isSubmitting ? "Submitting..." : "Book a Demo"}
             </Button>
           </form>
         </ContactCard>
