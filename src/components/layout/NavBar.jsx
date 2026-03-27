@@ -37,7 +37,7 @@ export function NavBar() {
 				</button>
 
 				{/* Desktop Layout */}
-				<div className="hidden md:flex items-center justify-between w-full">
+				<div className="hidden md:flex items-center justify-center gap-x-6 lg:gap-x-12 w-full">
 					{/* Brand */}
 					<Link to="/" className="flex items-center space-x-2 shrink-0 group">
 						<Scale className="text-blue-600 h-8 w-8 transition-transform group-hover:scale-110" />
@@ -47,16 +47,15 @@ export function NavBar() {
 					</Link>
 
 					{/* Desktop Links */}
-					<div className="flex items-center space-x-8">
+					<div className="flex items-center space-x-6 lg:space-x-8">
 						{navLinks.map((link) => (
 							<Link
 								key={link.name}
 								to={link.path}
-								className={`text-sm font-semibold transition-colors hover:text-blue-600 ${
-									location.pathname === link.path
-										? 'text-blue-600'
-										: 'text-slate-600 dark:text-slate-300'
-								}`}
+								className={`text-sm font-semibold whitespace-nowrap transition-colors hover:text-blue-600 ${location.pathname === link.path
+									? 'text-blue-600'
+									: 'text-slate-600 dark:text-slate-300'
+									}`}
 							>
 								{link.name}
 							</Link>
@@ -86,11 +85,10 @@ export function NavBar() {
 									key={link.name}
 									to={link.path}
 									onClick={() => setIsOpen(false)}
-									className={`text-sm font-semibold transition-colors py-2 hover:text-blue-600 ${
-										location.pathname === link.path
-											? 'text-blue-600'
-											: 'text-slate-600 dark:text-slate-300'
-									}`}
+									className={`text-sm font-semibold transition-colors py-2 hover:text-blue-600 ${location.pathname === link.path
+										? 'text-blue-600'
+										: 'text-slate-600 dark:text-slate-300'
+										}`}
 								>
 									{link.name}
 								</Link>

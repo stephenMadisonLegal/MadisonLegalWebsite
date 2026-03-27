@@ -3,6 +3,7 @@ import RadialOrbitalTimeline from "@/components/ui/radial-orbital-timeline";
 import BeforeAfterSplit from "@/components/ui/before-after-split";
 import ScrollStoryPath from "@/components/ui/scroll-story-path";
 import { MapPin, RefreshCw, Scale, Zap } from "lucide-react";
+import { SEO } from "@/components/ui/seo";
 
 const TIMELINE_DATA = [
   {
@@ -50,6 +51,10 @@ const TIMELINE_DATA = [
 export default function HowAutomationWorks() {
   return (
     <div className="w-full flex-1">
+      <SEO 
+        title="How AI Automation Works | MadisonLegal Methodology" 
+        description="Learn how MadisonLegal analyzes, builds, and deploys custom AI workflows integrated seamlessly into your practice management tools." 
+      />
       <div className="pt-12 pb-0" id="methodology">
         <RadialOrbitalTimeline timelineData={TIMELINE_DATA} />
       </div>

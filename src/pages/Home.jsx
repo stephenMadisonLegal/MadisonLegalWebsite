@@ -4,6 +4,7 @@ import ScrollExpandMedia from "@/components/ui/scroll-expansion-hero";
 import { ArticleCard } from "@/components/ui/card-23";
 import IntegrationHero from "@/components/ui/integration-hero";
 import { Button } from "@/components/ui/button";
+import { SEO } from "@/components/ui/seo";
 
 const FEATURES_DATA = [
   {
@@ -32,6 +33,10 @@ const FEATURES_DATA = [
 export default function Home() {
   return (
     <div className="w-full">
+      <SEO 
+        title="MadisonLegal | AI Workflow Automation for Law Firms" 
+        description="Revolutionize your law firm with automated AI workflows. Free your team from tedious data entry and reclaim billable hours today." 
+      />
       <ScrollExpandMedia
         mediaType="image"
         bgImageSrc="https://images.unsplash.com/photo-1529854140025-25995121f16f?auto=format&fit=crop&q=80&w=2000"

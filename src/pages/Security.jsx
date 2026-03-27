@@ -1,6 +1,7 @@
 import React from "react";
 import { ArticleCard } from "@/components/ui/card-23";
 import { ShieldCheck } from "lucide-react";
+import { SEO } from "@/components/ui/seo";
 
 const SECURITY_DATA = [
   {
@@ -36,6 +37,10 @@ const SECURITY_DATA = [
 export default function Security() {
   return (
     <div className="w-full flex-1 pt-12 pb-24 bg-slate-50 relative overflow-hidden">
+      <SEO 
+        title="Enterprise Security & Compliance | MadisonLegal" 
+        description="Bank-level security, isolated VPS, and encrypted environments ensuring attorney-client privilege while utilizing AI insights." 
+      />
       {/* Decorative gradient */}
       <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-blue-100/40 rounded-full blur-3xl -z-10 translate-x-1/2 -translate-y-1/2"></div>
 

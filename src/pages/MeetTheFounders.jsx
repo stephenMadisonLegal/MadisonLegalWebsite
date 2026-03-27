@@ -2,6 +2,7 @@ import React from "react";
 import { FounderCard } from "@/components/ui/founder-card";
 import milanImg from "@/assets/Milan.png";
 import stephenImg from "@/assets/Stephen.jpg";
+import { SEO } from "@/components/ui/seo";
 
 const FOUNDERS = [
   {
@@ -25,6 +26,10 @@ const FOUNDERS = [
 export default function MeetTheFounders() {
   return (
     <div className="w-full flex-1 pt-12">
+      <SEO 
+        title="Meet the Founders | Milan & Stephen | MadisonLegal" 
+        description="Meet the multidisciplinary team behind MadisonLegal, blending high-level engineering logic with modern legal procedures." 
+      />
       <div className="container mx-auto px-6 max-w-7xl">
         <div className="text-center mb-16">
           <span className="inline-block px-4 py-1.5 mb-6 text-sm font-semibold rounded-full border border-blue-200 bg-white text-blue-700 shadow-sm">
