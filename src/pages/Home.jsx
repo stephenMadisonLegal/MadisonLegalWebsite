@@ -5,6 +5,7 @@ import { ArticleCard } from "@/components/ui/card-23";
 import IntegrationHero from "@/components/ui/integration-hero";
 import { Button } from "@/components/ui/button";
 import { SEO } from "@/components/ui/seo";
+import bgVideo from "@/assets/bgvideo.mp4";
 
 const FEATURES_DATA = [
   {
@@ -38,9 +39,10 @@ export default function Home() {
         description="Revolutionize your law firm with automated AI workflows. Free your team from tedious data entry and reclaim billable hours today." 
       />
       <ScrollExpandMedia
-        mediaType="image"
+        mediaType="video"
         bgImageSrc="https://images.unsplash.com/photo-1529854140025-25995121f16f?auto=format&fit=crop&q=80&w=2000"
-        mediaSrc="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1200"
+        mediaSrc={bgVideo}
+        posterSrc="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1200"
         scrollToExpand="Scroll to explore our capabilities"
       >
         <div className="py-24 text-center" id="cta">
