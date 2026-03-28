@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patentability Analysis: SuppVis</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #ffffff;
+            color: #2c3e50;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #3498db;
+            margin-top: 40px;
+            border-left: 5px solid #2c3e50;
+            padding-left: 15px;
+        }
+
+        h3 {
+            color: #2c3e50;
+            margin-top: 25px;
+            font-weight: 600;
+        }
+
+        .meta-box {
+            background-color: #f8f9fa;
+            border: 1px solid #bdc3c7;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 30px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .meta-item strong {
+            display: block;
+            color: #3498db;
+            font-size: 0.85em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+
+        .outlook-box {
+            background-color: #3498db;
+            color: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .highlight-list {
+            background-color: #f1f8ff;
+            border-left: 5px solid #3498db;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .highlight-list ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .highlight-list li {
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .patent-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            background-color: #ffffff;
+            transition: transform 0.2s;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .patent-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            border-bottom: 1px solid #ecf0f1;
+            padding-bottom: 10px;
+        }
+
+        .card-title {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #2c3e50;
+        }
+
+        .relevance-tag {
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.8em;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .relevance-high {
+            background-color: #e74c3c;
+            color: white;
+        }
+
+        .relevance-med {
+            background-color: #f39c12;
+            color: white;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 30px 0;
+            font-size: 0.95em;
+        }
+
+        th {
+            background-color: #2c3e50;
+            color: #ffffff;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            border: 1px solid #ecf0f1;
+            padding: 12px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .action-box {
+            background-color: #fff3cd;
+            border: 1px solid #ffeeba;
+            color: #856404;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 40px;
+        }
+
+        .action-header {
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #856404;
+            padding-bottom: 10px;
+            display: block;
+        }
+
+        .risk-section {
+            background-color: #fff0f0;
+            padding: 15px;
+            border-left: 4px solid #c0392b;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Patentability Analysis Report</h1>
+    <div class="meta-box">
+        <div class="meta-item"> <strong>Invention Subject</strong> SuppVis: AI-Driven Personalized Supplement
+            Optimization System </div>
+        <div class="meta-item"> <strong>Date</strong> October 2025 </div>
+        <div class="meta-item"> <strong>Analysis Scope</strong> Novelty, Non-Obviousness (§103), Eligibility (§101)
+        </div>
+    </div>
+    <div class="outlook-box"> PATENTABILITY RATING: MODERATE TO STRONG <div
+            style="font-size: 0.8em; font-weight: normal; margin-top: 10px;"> Contingent on specific "Interaction Graph"
+            claims and "Unexpected Results" data. Broad claims face significant Section 103 risks. </div>
+    </div>
+    <h2>Core Novel Elements</h2>
+    <div class="highlight-list">
+        <ul>
+            <li><strong>Dynamic Supplement Interaction Graph:</strong> A network model with weighted edges representing
+                relationship strength, directional influence, and confidence metrics derived from longitudinal data,
+                distinguishing it from static databases.</li>
+            <li><strong>Explainable Reasoning Layer:</strong> An explicit architecture that generates mechanistic,
+                human-readable logic for recommendations (e.g., citation of evidence, interaction predictions), a
+                departure from "black box" AI health systems.</li>
+            <li><strong>Longitudinal Feedback Loop:</strong> A continuous refinement mechanism that propagates
+                user-specific outcome data back into the interaction graph to update edge weights and timing
+                correlations.</li>
+            <li><strong>Timing-Only Optimization:</strong> The capability to achieve outcome improvements (predicted
+                10-25%) via timing adjustments of existing regimens without dosage changes.</li>
+        </ul>
+    </div>
+    <h2>Prior Art Landscape & Risk Assessment</h2>
+    <p>The following references represent the most significant hurdles to patentability, particularly regarding Section
+        103 (Obviousness).</p>
+    <div class="patent-card">
+        <div class="card-header"> <span class="card-title">US20190295440A1: Systems and Methods for Food Analysis,
+                Personalized Recommendations</span> <span class="relevance-tag relevance-high">CRITICAL RISK</span>
+        </div>
+        <p><strong>Summary:</strong> Discloses a comprehensive system for collecting multi-source data, standardizing
+            it, and applying predictive models to determine food-body effects and generate recommendations.</p>
+        <p><strong>Conflict:</strong> Explicitly anticipates the "data collection &rarr; correlation &rarr;
+            recommendation" workflow. Examiners may argue that applying this methodology from "food" to "supplements" is
+            an obvious variation.</p>
+        <p><strong>Differentiation Strategy:</strong> Focus on the <em>Longitudinal Feedback Loop</em> and the specific
+            <em>Graph-Based</em> weighting algorithms which are not disclosed in this linear predictive model.</p>
+    </div>
+    <div class="patent-card">
+        <div class="card-header"> <span class="card-title">WO2020257613A1: Drug-Food Interaction Prediction</span> <span
+                class="relevance-tag relevance-high">HIGH RELEVANCE</span> </div>
+        <p><strong>Summary:</strong> Discloses multi-layer protein-protein interaction networks to identify interactions
+            between drugs and foods based on network topology.</p>
+        <p><strong>Conflict:</strong> Establishes that network/graph-based modeling is known in the ingested substance
+            domain. </p>
+        <p><strong>Differentiation Strategy:</strong> Distinguish SuppVis's <em>Outcome-Based</em> weighting (empirical
+            user data) from this reference's <em>Mechanistic</em> weighting (protein pathways). Argue there is no
+            motivation to combine mechanistic models with consumer self-tracking data.</p>
+    </div>
+    <div class="patent-card">
+        <div class="card-header"> <span class="card-title">US20190244122A1: Explainable Artificial Intelligence</span>
+            <span class="relevance-tag relevance-med">MEDIUM RELEVANCE</span> </div>
+        <p><strong>Summary:</strong> Techniques for developing explainable AI using logic rules and knowledge
+            representation to provide human-understandable reasoning.</p>
+        <p><strong>Conflict:</strong> Renders the concept of "explainability" broadly known. Claims must be specific to
+            the <em>application</em> of explainability to supplement interaction confidence intervals.</p>
+    </div>
+    <h2>Technical Merit vs. Claim Priority</h2>
+    <p>Strategic mapping of invention features against their likelihood of allowance and commercial value.</p>
+    <table>
+        <thead>
+            <tr>
+                <th>Feature Component</th>
+                <th>Novelty Score</th>
+                <th>Obviousness Risk</th>
+                <th>Claim Priority</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Interaction Graph Structure</strong></td>
+                <td>Medium</td>
+                <td>High (due to WO2016191760A1)</td>
+                <td><strong>Primary</strong> (System Claim)</td>
+            </tr>
+            <tr>
+                <td><strong>Longitudinal Feedback Loop</strong></td>
+                <td>High</td>
+                <td>Medium</td>
+                <td><strong>High</strong> (Dependent/Method)</td>
+            </tr>
+            <tr>
+                <td><strong>Explainable Reasoning Layer</strong></td>
+                <td>High</td>
+                <td>Medium</td>
+                <td><strong>High</strong> (Differentiation Factor)</td>
+            </tr>
+            <tr>
+                <td><strong>Multi-Source Data Fusion</strong></td>
+                <td>Low</td>
+                <td>Critical (US20190295440A1)</td>
+                <td>Low (Supporting only)</td>
+            </tr>
+            <tr>
+                <td><strong>Timing Optimization</strong></td>
+                <td>Very High</td>
+                <td>Low</td>
+                <td><strong>High</strong> (Unexpected Results)</td>
+            </tr>
+        </tbody>
+    </table>
+    <h2>Subject Matter Eligibility (§ 101) & Regulatory Strategy</h2>
+    <div class="risk-section">
+        <h3>Section 101 Risk: Abstract Idea</h3>
+        <p>Claims directed purely to "collecting user data and generating recommendations" will likely be rejected as
+            abstract ideas (Recentive Analytics v. Fox Corp). <strong>Mitigation:</strong> Claims must recite specific
+            technical improvements to the computer's functionality—specifically the <em>dynamic re-weighting of graph
+                edges based on latency analysis</em>.</p>
+    </div>
+    <div class="risk-section">
+        <h3>FDA "SaMD" Considerations</h3>
+        <p>SuppVis qualifies as a "General Wellness" product if claims avoid disease treatment language (e.g., "improve
+            sleep quality" vs "treat insomnia"). <strong>Strategy:</strong> Ensure patent claims mirror this language to
+            avoid creating evidence that could be used by the FDA to reclassify the software as a Medical Device.</p>
+    </div>
+    <div class="action-box"> <span class="action-header">Strategic Recommendations & Next Steps</span>
+        <ul>
+            <li><strong>Immediate Filing:</strong> File a Provisional Patent Application within 30 days. Priority is
+                critical due to the crowded "AI Health" landscape.</li>
+            <li><strong>Drafting Focus:</strong> Draft Independent Claim 1 as a System claim focused on the
+                <em>Interaction Graph</em> architecture. Avoid broad method claims that sound like "mental processes."
+            </li>
+            <li><strong>Enablement Data:</strong> The specification must include pseudocode for the edge-weighting
+                algorithm. "Black box" AI claims are failing under § 112.</li>
+            <li><strong>Evidence Generation:</strong> actively collect data proving the "Unexpected Result" that timing
+                adjustments alone yield 10-25% improvement. This is the strongest defense against an Obviousness
+                rejection based on the combination of Food + Drug prior art.</li>
+            <li><strong>Explainability Claim:</strong> Explicitly claim the generation of mechanistic explanations as a
+                technical constraint, not just a UI feature, to distance the invention from generic recommender systems.
+            </li>
+        </ul>
+    </div>
+</body>
+
+</html>

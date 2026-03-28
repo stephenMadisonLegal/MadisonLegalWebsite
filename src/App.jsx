@@ -6,6 +6,7 @@ import HowAutomationWorks from "./pages/HowAutomationWorks";
 import Security from "./pages/Security";
 import MeetTheFounders from "./pages/MeetTheFounders";
 import BookADemo from "./pages/BookADemo";
+import Demo from "./pages/Demo";
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -22,6 +23,9 @@ function App() {
     <>
       <ScrollToTop />
       <Routes>
+        {/* Demo — standalone page with its own header/footer */}
+        <Route path="/demo" element={<Demo />} />
+        {/* Main site inside Layout */}
         <Route path="/" element={<Layout />}>
           {/* Index route for Home */}
           <Route index element={<Home />} />
