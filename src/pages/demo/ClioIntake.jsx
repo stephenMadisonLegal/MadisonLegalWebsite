@@ -128,18 +128,19 @@ const ClioIntake = ({ navigate }) => {
                                 <CheckCircle className="w-10 h-10" />
                             </div>
                             <h3 className="text-3xl font-serif font-bold text-slate-800 mb-4">Submission Successful</h3>
-                            <div className="bg-slate-50 border border-slate-100 rounded-xl p-6 max-w-md">
-                                <p className="text-slate-600 text-lg">Everything has been uploaded in Clio.</p>
+                            <div className="w-full max-w-2xl mx-auto mb-6">
+                                <img
+                                    src="/demo-assets/clio-output.png"
+                                    alt="Clio Upload Confirmation"
+                                    className="w-full rounded-xl border border-slate-200 shadow-md"
+                                />
                             </div>
-                            <p className="text-slate-500 mt-6 max-w-md">
-                                Thank you for providing your information. Our team will review your submission shortly.
-                            </p>
                             <Button
                                 onClick={() => {
                                     setStep('form');
                                     navigate('ip-law');
                                 }}
-                                className="mt-8 px-8"
+                                className="mt-4 px-8"
                             >
                                 Return to Dashboard
                             </Button>

@@ -84,12 +84,15 @@ const MedicalContradiction = ({ navigate }) => {
                     {/* RESULTS STEP */}
                     {step === 'results' && (
                         <div className="animate-in fade-in slide-in-from-bottom-4">
-                            <div className="flex justify-end mb-4">
+                            <div className="flex justify-end mb-4 gap-2 flex-wrap">
                                 <Button onClick={handleExportPdf} variant="outline" className="text-sm py-1 flex items-center gap-2">
                                     <Download className="w-4 h-4" /> Export PDF
                                 </Button>
-                                <Button onClick={() => setStep('upload')} variant="primary" className="ml-2 text-sm py-1">
+                                <Button onClick={() => setStep('upload')} variant="primary" className="text-sm py-1">
                                     New Analysis
+                                </Button>
+                                <Button onClick={() => navigate('pi-law')} variant="outline" className="text-sm py-1">
+                                    Return to Dashboard
                                 </Button>
                             </div>
                             <div className="bg-white border border-slate-200 shadow-sm mx-auto max-w-3xl overflow-hidden min-h-[800px]">

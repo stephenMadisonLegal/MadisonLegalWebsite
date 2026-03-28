@@ -204,12 +204,15 @@ const FigureConversion = ({ navigate }) => {
                                 />
                             </div>
 
-                            <div className="flex justify-center gap-4">
+                            <div className="flex justify-center gap-4 flex-wrap">
                                 <Button variant="outline" onClick={resetAll}>
                                     Process Another Figure
                                 </Button>
                                 <Button onClick={downloadImage} className="flex items-center gap-2">
                                     <Download className="w-4 h-4" /> Download Figure
+                                </Button>
+                                <Button variant="outline" onClick={() => navigate('ip-law')}>
+                                    Return to Dashboard
                                 </Button>
                             </div>
                         </div>

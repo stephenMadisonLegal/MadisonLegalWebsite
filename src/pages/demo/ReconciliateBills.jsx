@@ -108,7 +108,7 @@ const ReconciliateBills = ({ navigate }) => {
                                 <p className="text-slate-600 mb-6 max-w-md mx-auto">
                                     The medical bills have been successfully processed and structured into a CSV format.
                                 </p>
-                                <div className="flex flex-col sm:flex-row justify-center gap-4 w-full max-w-sm mx-auto mb-8">
+                                <div className="flex flex-col sm:flex-row justify-center gap-4 w-full max-w-sm mx-auto mb-8 flex-wrap">
                                     <Button onClick={handleDownloadCsv} className="flex items-center justify-center gap-2 w-full">
                                         <Download className="w-5 h-5" /> Download CSV
                                     </Button>
@@ -118,6 +118,13 @@ const ReconciliateBills = ({ navigate }) => {
                                         className="w-full justify-center"
                                     >
                                         Process Another
+                                    </Button>
+                                    <Button
+                                        variant="outline"
+                                        onClick={() => navigate('pi-law')}
+                                        className="w-full justify-center"
+                                    >
+                                        Return to Dashboard
                                     </Button>
                                 </div>
                             </div>
