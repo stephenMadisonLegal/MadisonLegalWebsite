@@ -18,7 +18,7 @@ const FEATURES_DATA = [
   {
     tag: "Precision",
     title: "Enhance Accuracy",
-    description: "Eliminate human error in case preparation and legal research. Our AI workflows guarantee consistency and rigorous factual precision.",
+    description: "Eliminate human error and enhance efficiency in case preparation and legal research. Our AI workflows guarantee consistency and rigorous factual precision.",
     imageUrl: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80&w=800",
     imageAlt: "Code running on screen",
   },
@@ -50,7 +50,7 @@ export default function Home() {
             Ready to Revolutionize Your Firm?
           </h2>
           <p className="text-xl text-slate-600 mb-10 max-w-2xl mx-auto font-medium">
-            Join leading law firms who have already automated their practice. We will architect and deploy your customized AI system completely risk-free—if it doesn't deliver measurable value to your firm, you pay nothing. Schedule a consultation today.
+            Join law firms who have already automated parts of their practice. We'll architect and deploy your customized AI system completely risk-free—if it doesn't deliver measurable value to your firm, you pay nothing. Schedule a consultation today.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button asChild size="lg" className="h-16 px-10 bg-gradient-to-br from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 border-none text-white text-xl font-bold shadow-xl shadow-purple-500/30 hover:shadow-2xl hover:shadow-purple-500/50 transition-all rounded-xl w-full sm:w-auto">
