@@ -34,9 +34,9 @@ const FEATURES_DATA = [
 export default function Home() {
   return (
     <div className="w-full">
-      <SEO 
-        title="MadisonLegal | AI Workflow Automation for Law Firms" 
-        description="Revolutionize your law firm with automated AI workflows. Free your team from tedious data entry and reclaim billable hours today." 
+      <SEO
+        title="MadisonLegal | AI Workflow Automation for Law Firms"
+        description="Revolutionize your law firm with automated AI workflows. Free your team from tedious data entry and reclaim billable hours today."
       />
       <ScrollExpandMedia
         mediaType="video"
@@ -55,9 +55,6 @@ export default function Home() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button asChild size="lg" className="h-16 px-10 bg-gradient-to-br from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 border-none text-white text-xl font-bold shadow-xl shadow-purple-500/30 hover:shadow-2xl hover:shadow-purple-500/50 transition-all rounded-xl w-full sm:w-auto">
               <Link to="/book-a-demo">Book a Demo</Link>
-            </Button>
-            <Button asChild size="lg" variant="outline" className="h-16 px-10 border-2 border-slate-200 hover:border-blue-600 hover:text-blue-600 hover:bg-blue-50 text-slate-900 text-xl font-bold transition-all rounded-xl w-full sm:w-auto">
-              <Link to="/demo">Try Live Demo</Link>
             </Button>
           </div>
         </div>
