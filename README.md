@@ -1,34 +1,80 @@
-# MadisonLegal
+<div align="center">
+  
+# ⚖️ Madison Legal
+**Elevating Legal Excellence with AI-Driven Automation.**
 
-MadisonLegal provides AI-driven n8n workflow automation for law firms, enabling them to save time and money while creating more opportunities for growth.
+[![Industry](https://img.shields.io/badge/Industry-Legal_Tech-blue?style=for-the-badge)](https://madisonlegal.ai/)
+[![Core Tech](https://img.shields.io/badge/Tech-AI_Automation-orange?style=for-the-badge)](https://madisonlegal.ai/)
+[![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)](https://madisonlegal.ai/)
 
-## Overview
+*Madison Legal provides specialized n8n workflow automation tailored for the legal industry, enabling law firms to optimize high-volume manual processes and maximize billable output.*
 
-This repository contains the front-end landing page and associated content for MadisonLegal. It is built using:
-- **React**: For UI components.
-- **Vite**: For fast development and bundling.
-- **Tailwind CSS**: For styling and responsive design.
+---
 
-## Getting Started
+</div>
 
-1. Check out the repository.
-2. Install dependencies:
-   ```bash
-   npm install
-   ```
-3. Start the local development server:
-   ```bash
-   npm run dev
-   ```
-4. Build for production:
-   ```bash
-   npm run build
-   ```
+## 🌟 Core Identity
 
-## Features
+We bridge the gap between complex legal workflows and autonomous AI agents. By integrating advanced orchestration with domain-specific logic, we help law firms achieve unprecedented operational efficiency.
 
-- **Scroll-Expansion Hero Section**: A dynamic entry point for users.
-- **Interactive "How Automation Works" Timeline**: Explains the n8n automation process visually.
-- **Meet the Founders**: Biographies of the leadership team (Milan & Stephen Giang).
-- **Contact Form**: Easy way for potential clients to get in touch.
-- **Legal Documentation**: Fully integrated Terms & Conditions and Privacy Policy.
+### 💼 Operational Philosophy
+- **Security-First Integration:** Law firms handle highly sensitive data. We prioritize secure API handling and private, isolated environments.
+- **Actionable AI:** We don't just generate text; we build systems that *act*—filling forms, summarizing litigation records, and managing client communications automatically.
+
+---
+
+## 🛠️ Technology Stack
+
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-FF6E4A?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/Vite-B73BFE?style=for-the-badge&logo=vite&logoColor=FFD62E" alt="Vite"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+</p>
+
+### Key Focus Areas
+1. **Client Intake Automation:** Streamlining the initial data gathering and screening processes using intelligent forms.
+2. **Litigation Support:** Leveraging AI to analyze case files, draft summaries, and monitor deadlines.
+3. **Workflow Orchestration:** Connecting disparate legal tools through robust n8n-based middleware.
+
+---
+
+## 🏗️ Repository Structure
+
+This repository contains the front-end landing page and core logic for the Madison Legal portal:
+
+| Directory | Description | Primary Tech |
+| :--- | :--- | :--- |
+| **`/src`** | Main application source code including React components. | `React / Vite` |
+| **`/assets`** | High-quality media and brand identity assets. | `Images / Video` |
+| **`/public`** | Static assets and configuration files. | `HTML / CSS` |
+
+---
+
+## 🚀 Running the Application
+
+To start the development environment locally, ensure you have **Node.js** and **npm** installed.
+
+### ⚡ Quick Start
+
+```bash
+# Install dependencies
+npm install
+
+# Start the Vite development server
+npm run dev
+```
+
+### 📦 Production Build
+
+```bash
+# Generate optimized production files
+npm run build
+```
+
+---
+
+<div align="center">
+  <i>Developed and engineered by Stephen Giang & NextFlow Solutions.</i>
+</div>
