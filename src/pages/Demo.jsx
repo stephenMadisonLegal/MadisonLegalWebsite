@@ -9,6 +9,7 @@ import PatentabilityAnalysis from './demo/PatentabilityAnalysis';
 import MedicalContradiction from './demo/MedicalContradiction';
 import ReconciliateBills from './demo/ReconciliateBills';
 import ClioIntake from './demo/ClioIntake';
+import { SEO } from '@/components/ui/seo';
 
 const DEMO_VIEWS = {
     home: DemoHome,
@@ -322,6 +323,10 @@ export default function Demo() {
 
     return (
         <div className="min-h-screen flex flex-col bg-slate-50 text-slate-800 font-sans selection:bg-amber-100 selection:text-amber-900">
+            <SEO 
+                title="Interactive Demo | MadisonLegal AI Workflows" 
+                description="Experience the power of MadisonLegal's AI automation. Explore real-world legal workflows for IP law, personal injury, and firm-wide efficiency." 
+            />
             {/* Demo Header */}
             <header className="bg-slate-900 text-white shadow-lg sticky top-0 z-50">
                 <div className="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">

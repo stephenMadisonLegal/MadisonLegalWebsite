@@ -19,6 +19,7 @@ export function Footer() {
     { name: "How Automation Works", path: "/how-automation-works" },
     { name: "Security", path: "/security" },
     { name: "Meet the Founders", path: "/meet-the-founders" },
+    { name: "See Demo", path: "/demo" },
     { name: "Book a Demo", path: "/book-a-demo" },
   ];
 

@@ -52,9 +52,14 @@ export default function Home() {
           <p className="text-xl text-slate-600 mb-10 max-w-2xl mx-auto font-medium">
             Join leading law firms who have already automated their practice. We will architect and deploy your customized AI system completely risk-free—if it doesn't deliver measurable value to your firm, you pay nothing. Schedule a consultation today.
           </p>
-          <Button asChild size="lg" className="h-16 px-10 bg-gradient-to-br from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 border-none text-white text-xl font-bold shadow-xl shadow-purple-500/30 hover:shadow-2xl hover:shadow-purple-500/50 transition-all rounded-xl">
-            <Link to="/book-a-demo">Book a Demo</Link>
-          </Button>
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+            <Button asChild size="lg" className="h-16 px-10 bg-gradient-to-br from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 border-none text-white text-xl font-bold shadow-xl shadow-purple-500/30 hover:shadow-2xl hover:shadow-purple-500/50 transition-all rounded-xl w-full sm:w-auto">
+              <Link to="/book-a-demo">Book a Demo</Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="h-16 px-10 border-2 border-slate-200 hover:border-blue-600 hover:text-blue-600 hover:bg-blue-50 text-slate-900 text-xl font-bold transition-all rounded-xl w-full sm:w-auto">
+              <Link to="/demo">Try Live Demo</Link>
+            </Button>
+          </div>
         </div>
 
         {/* Features Row */}

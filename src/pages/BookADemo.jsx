@@ -93,8 +93,8 @@ export default function BookADemo() {
               </div>
               <div className="flex flex-col gap-2 flex-1">
                 <label htmlFor="company-size" className="text-sm font-bold text-slate-700 uppercase tracking-widest whitespace-nowrap">Company Size</label>
-                <select id="company-size" required className="h-12 border border-slate-200 bg-white shadow-sm rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-400">
-                  <option value="" disabled selected>Select...</option>
+                <select id="company-size" defaultValue="" required className="h-12 border border-slate-200 bg-white shadow-sm rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-slate-400">
+                  <option value="" disabled>Select...</option>
                   <option value="1-10">1-10</option>
                   <option value="11-50">11-50</option>
                   <option value="51-200">51-200</option>
