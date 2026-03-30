@@ -14,27 +14,16 @@ jobs:
             - name: Deploy via SSH
               uses: appleboy/ssh-action@v1.2.0
               with:
-                  host: "${{ secrets.SSH_HOST }}"
-                  username: "${{ secrets.SSH_USERNAME }}"
-                  # This should be your PRIVATE KEY (the one without .pub)
-                  key: "${{ secrets.SSH_PRIVATE_KEY }}"
+                  host: ${{ secrets.SSH_HOST }}
+                  username: ${{ secrets.SSH_USERNAME }}
+                  key: ${{ secrets.SSH_PRIVATE_KEY }}
                   script: |
-                      echo "🚀 Starting Deployment for MadisonLegal.ai..."
-
-                      # 1. Load Node environment (Ensures npm/node are found)
+                      echo "🚀 Starting Deployment..."
                       export NVM_DIR="$HOME/.nvm"
                       [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-
-                      # 2. Go to project directory
                       cd ~/MadisonLegal
-
-                      # 3. Update code and build
                       git pull origin main
                       npm install
                       npm run build
-
-                      # 4. Refresh Web Server
-                      # We use sudo here because Nginx requires root-level reload
                       sudo nginx -t && sudo systemctl reload nginx
-
                       echo "✅ Deployment Successful!"
