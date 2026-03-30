@@ -17,6 +17,7 @@ jobs:
                   host: "${{ secrets.SSH_HOST }}"
                   username: "${{ secrets.SSH_USERNAME }}"
                   # This should be your PRIVATE KEY (the one without .pub)
+                  key: "${{ secrets.SSH_PRIVATE_KEY }}"
                   script: |
                       echo "🚀 Starting Deployment for MadisonLegal.ai..."
 
