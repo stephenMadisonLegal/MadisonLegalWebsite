@@ -27,6 +27,7 @@ export default function BookADemo() {
         };
 
         try {
+            console.log(API_ENDPOINTS.CONTACT);
             const response = await fetch(API_ENDPOINTS.CONTACT, {
                 method: "POST",
                 headers: {
