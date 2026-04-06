@@ -9,7 +9,6 @@ import BookADemo from "./pages/BookADemo";
 import Demo from "./pages/Demo";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsAndConditions from "./pages/TermsAndConditions";
-import PrivateWealthClock from "./pages/clients/privatewealthlawinc/PrivateWealthClock";
 
 function ScrollToTop() {
     const { pathname } = useLocation();
@@ -39,7 +38,6 @@ function App() {
                     <Route path="book-a-demo" element={<BookADemo />} />
                     <Route path="privacy-policy" element={<PrivacyPolicy />} />
                     <Route path="terms-and-conditions" element={<TermsAndConditions />} />
-                    <Route path="privatewealthlawinc/clock" element={<PrivateWealthClock />} />
                 </Route>
             </Routes>
         </>
