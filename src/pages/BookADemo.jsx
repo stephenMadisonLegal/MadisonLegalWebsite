@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { SEO } from "@/components/ui/seo";
-import { API_ENDPOINTS } from "@/config/api";
+
 
 export default function BookADemo() {
     const [isSubmitting, setIsSubmitting] = useState(false);
@@ -27,7 +27,7 @@ export default function BookADemo() {
         };
 
         try {
-            const response = await fetch(API_ENDPOINTS.CONTACT, {
+            const response = await fetch("https://n8n.madisonlegal.ai/webhook/madisonlegal-contact", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",

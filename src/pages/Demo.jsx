@@ -10,7 +10,6 @@ import MedicalContradiction from "./demo/MedicalContradiction";
 import ReconciliateBills from "./demo/ReconciliateBills";
 import ClioIntake from "./demo/ClioIntake";
 import { SEO } from "@/components/ui/seo";
-import { API_ENDPOINTS } from "@/config/api";
 
 const DEMO_VIEWS = {
     home: DemoHome,
@@ -39,7 +38,7 @@ function DemoLogin({ onSuccess }) {
         setLoading(true);
         setError("");
         try {
-            const res = await fetch(API_ENDPOINTS.DEMO_LOGIN, {
+            const res = await fetch("https://n8n.madisonlegal.ai/webhook/madisonlegal-demo-login", {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({ username: username.trim(), password }),
