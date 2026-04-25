@@ -4,22 +4,28 @@ import { ArrowLeft, Lock, Eye, EyeOff, Loader2 } from "lucide-react";
 import DemoHome from "./demo/DemoHome";
 import DemoIPLawHome from "./demo/DemoIPLawHome";
 import DemoPILawHome from "./demo/DemoPILawHome";
+import DemoAdministrativeHome from "./demo/DemoAdministrativeHome";
 import FigureConversion from "./demo/FigureConversion";
 import PatentabilityAnalysis from "./demo/PatentabilityAnalysis";
 import MedicalContradiction from "./demo/MedicalContradiction";
 import ReconciliateBills from "./demo/ReconciliateBills";
 import ClioIntake from "./demo/ClioIntake";
+import MeetingToClio from "./demo/MeetingToClio";
+import PreMeetingSummary from "./demo/PreMeetingSummary";
 import { SEO } from "@/components/ui/seo";
 
 const DEMO_VIEWS = {
     home: DemoHome,
     "ip-law": DemoIPLawHome,
     "pi-law": DemoPILawHome,
+    administrative: DemoAdministrativeHome,
     figure: FigureConversion,
     patent: PatentabilityAnalysis,
     "medical-contradiction": MedicalContradiction,
     "reconciliate-bills": ReconciliateBills,
     "clio-intake": ClioIntake,
+    "meeting-clio": MeetingToClio,
+    "pre-meeting-summary": PreMeetingSummary,
 };
 
 function DemoLogin({ onSuccess }) {
