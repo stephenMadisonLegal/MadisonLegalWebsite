@@ -1,6 +1,11 @@
 import React, { useState } from 'react';
-import { ChevronLeft, Loader2, Sparkles, Database } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Loader2, Sparkles, Database, X } from 'lucide-react';
 import Button from './components/Button';
+
+const PRE_MEETING_IMAGES = [
+    { src: "/demo-assets/clio/matter-output.png", alt: "Matter Details", label: "Matter Details" },
+    { src: "/demo-assets/clio/contact_notes.png", alt: "Contact Notes", label: "Contact Notes" }
+];
 
 const PRE_MEETING_JSON = {
     response: {
@@ -26,6 +31,7 @@ const PRE_MEETING_JSON = {
 
 const PreMeetingSummary = ({ navigate }) => {
     const [step, setStep] = useState('setup'); // setup | processing | results
+    const [selectedImageIdx, setSelectedImageIdx] = useState(null);
 
     const handleGenerate = async () => {
         setStep('processing');
@@ -106,20 +112,18 @@ const PreMeetingSummary = ({ navigate }) => {
                                 <p className="text-sm text-slate-500 -mt-2">This data already exists in Clio matters and will be analyzed.</p>
                                 
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mt-2">
-                                    <div className="flex flex-col gap-2">
-                                        <div className="relative group rounded-xl overflow-hidden border border-slate-200 shadow-sm">
-                                            <img src="/demo-assets/clio/matter-output.png" alt="Matter Output" className="w-full h-auto object-cover" />
-                                            <div className="absolute inset-0 bg-slate-900/10 group-hover:bg-transparent transition-colors"></div>
+                                    {PRE_MEETING_IMAGES.map((img, idx) => (
+                                        <div key={idx} className="flex flex-col gap-2">
+                                            <div 
+                                                className="relative group rounded-xl overflow-hidden border border-slate-200 shadow-sm cursor-pointer"
+                                                onClick={() => setSelectedImageIdx(idx)}
+                                            >
+                                                <img src={img.src} alt={img.alt} className="w-full h-auto object-cover" />
+                                                <div className="absolute inset-0 bg-slate-900/10 group-hover:bg-transparent transition-colors"></div>
+                                            </div>
+                                            <p className="text-xs text-center text-slate-500 font-medium">{img.label}</p>
                                         </div>
-                                        <p className="text-xs text-center text-slate-500 font-medium">Matter Details</p>
-                                    </div>
-                                    <div className="flex flex-col gap-2">
-                                        <div className="relative group rounded-xl overflow-hidden border border-slate-200 shadow-sm">
-                                            <img src="/demo-assets/clio/contact_notes.png" alt="Contact Notes" className="w-full h-auto object-cover" />
-                                            <div className="absolute inset-0 bg-slate-900/10 group-hover:bg-transparent transition-colors"></div>
-                                        </div>
-                                        <p className="text-xs text-center text-slate-500 font-medium">Contact Notes</p>
-                                    </div>
+                                    ))}
                                 </div>
                             </div>
 
@@ -147,6 +151,49 @@ const PreMeetingSummary = ({ navigate }) => {
                     {step === 'results' && renderDynamicUI(PRE_MEETING_JSON)}
                 </div>
             </div>
+
+            {/* IMAGE MODAL */}
+            {selectedImageIdx !== null && (
+                <div 
+                    className="fixed inset-0 z-50 flex items-center justify-center bg-slate-900/80 backdrop-blur-sm animate-in fade-in p-4 sm:p-8"
+                    onClick={() => setSelectedImageIdx(null)}
+                >
+                    <button 
+                        className="absolute top-6 right-6 text-white hover:text-slate-300 transition-colors p-2"
+                        onClick={() => setSelectedImageIdx(null)}
+                    >
+                        <X className="w-8 h-8" />
+                    </button>
+                    
+                    <button 
+                        className="absolute left-4 sm:left-12 text-white hover:text-slate-300 transition-colors p-2"
+                        onClick={(e) => {
+                            e.stopPropagation();
+                            setSelectedImageIdx(prev => (prev === 0 ? PRE_MEETING_IMAGES.length - 1 : prev - 1));
+                        }}
+                    >
+                        <ChevronLeft className="w-12 h-12" />
+                    </button>
+
+                    <div className="relative max-w-6xl max-h-full w-full flex items-center justify-center" onClick={(e) => e.stopPropagation()}>
+                        <img 
+                            src={PRE_MEETING_IMAGES[selectedImageIdx].src} 
+                            alt={PRE_MEETING_IMAGES[selectedImageIdx].alt} 
+                            className="max-w-full max-h-[85vh] object-contain rounded-xl shadow-2xl"
+                        />
+                    </div>
+
+                    <button 
+                        className="absolute right-4 sm:right-12 text-white hover:text-slate-300 transition-colors p-2"
+                        onClick={(e) => {
+                            e.stopPropagation();
+                            setSelectedImageIdx(prev => (prev === PRE_MEETING_IMAGES.length - 1 ? 0 : prev + 1));
+                        }}
+                    >
+                        <ChevronRight className="w-12 h-12" />
+                    </button>
+                </div>
+            )}
         </div>
     );
 };
