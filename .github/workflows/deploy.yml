@@ -1,0 +1,30 @@
+name: Deploy to Production
+
+on:
+  push:
+    branches: [main]
+
+# Cancels a previous run from THIS repo if it's still waiting (same-repo rapid pushes).
+# Cross-repo coordination is handled server-side by prod_deploy_coordinator.sh.
+concurrency:
+  group: deploy-${{ github.repository }}
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: SSH and trigger coordinated deploy
+        uses: appleboy/ssh-action@v1.2.0
+        with:
+          host: ${{ secrets.PROD_SSH_HOST }}
+          username: ${{ secrets.PROD_SSH_USER }}
+          key: ${{ secrets.PROD_SSH_KEY }}
+          port: ${{ secrets.PROD_SSH_PORT }}
+          script_stop: true
+          command_timeout: 30m
+          script: |
+            bash ~/MadisonLegalInfra/scripts/prod/prod_deploy_coordinator.sh \
+              "${{ github.event.repository.name }}" \
+              "${{ github.run_id }}"
