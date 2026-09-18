@@ -56,15 +56,9 @@ export default function TermsAndConditions() {
         
         <div className="mt-16 p-10 bg-slate-100 dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-[3rem] text-center shadow-sm">
           <h3 className="text-2xl md:text-3xl font-extrabold mb-4 text-slate-900 dark:text-white">Agreement Notice</h3>
-          <p className="text-slate-600 dark:text-slate-400 mb-10 max-w-2xl mx-auto text-lg font-medium">
+          <p className="text-slate-600 dark:text-slate-400 max-w-2xl mx-auto text-lg font-medium">
             By accessing or using our services, you agree to be bound by these Terms. If you do not agree, please do not use our automation products.
           </p>
-          <a 
-            href="/book-a-demo" 
-            className="inline-block px-10 py-4 bg-blue-600 hover:bg-blue-700 text-white font-bold rounded-xl shadow-lg shadow-blue-500/25 hover:shadow-xl hover:shadow-blue-500/40 transition-all transform hover:-translate-y-0.5"
-          >
-            Schedule Briefing
-          </a>
         </div>
       </div>
     </div>

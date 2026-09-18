@@ -209,21 +209,6 @@ const ScrollExpandMedia = ({
 													Law
 												</p>
 											</motion.div>
-
-											{/* The Book a Demo button that fades in */}
-											<motion.div
-												className="col-start-1 row-start-1 pointer-events-auto"
-												style={{
-													opacity: Math.min(scrollProgress * 3, 1),
-													display: scrollProgress === 0 ? 'none' : 'block',
-												}}
-											>
-												<Link to="/book-a-demo">
-													<Button className="bg-gradient-to-br from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white font-bold px-10 py-6 rounded-lg text-lg shadow-2xl shadow-purple-500/30 hover:shadow-purple-500/50 transition-all cursor-pointer border-none">
-														Book a Demo
-													</Button>
-												</Link>
-											</motion.div>
 										</div>
 									</motion.div>
 								</div>

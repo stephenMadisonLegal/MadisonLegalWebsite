@@ -61,17 +61,6 @@ export function NavBar() {
 							</Link>
 						))}
 					</div>
-
-					{/* CTA Button */}
-					<div className="flex items-center shrink-0">
-						<Button
-							asChild
-							size="sm"
-							className="bg-gradient-to-br from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 border-none text-white font-bold px-6 shadow-lg shadow-purple-500/30 animate-scale-pulse hover:animate-none transition-all"
-						>
-							<Link to="/book-a-demo">Book a Demo</Link>
-						</Button>
-					</div>
 				</div>
 			</div>
 
@@ -94,14 +83,6 @@ export function NavBar() {
 								</Link>
 							))}
 						</div>
-						<Button
-							asChild
-							size="lg"
-							className="bg-gradient-to-br from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 border-none text-white font-bold w-full shadow-lg shadow-purple-500/30 transition-all font-semibold"
-							onClick={() => setIsOpen(false)}
-						>
-							<Link to="/book-a-demo">Book a Demo</Link>
-						</Button>
 					</div>
 				</div>
 			)}

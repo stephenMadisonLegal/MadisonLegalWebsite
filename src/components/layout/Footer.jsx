@@ -9,7 +9,6 @@ export function Footer() {
     { name: "Security", path: "/security" },
     { name: "Meet the Founders", path: "/meet-the-founders" },
     { name: "Try Products", path: "/demo" },
-    { name: "Book a Demo", path: "/book-a-demo" },
   ];
 
   return (

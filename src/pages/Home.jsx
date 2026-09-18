@@ -45,20 +45,6 @@ export default function Home() {
         posterSrc="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=1200"
         scrollToExpand="Scroll to explore our capabilities"
       >
-        <div className="py-24 text-center" id="cta">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-6">
-            Ready to Revolutionize Your Firm?
-          </h2>
-          <p className="text-xl text-slate-600 mb-10 max-w-2xl mx-auto font-medium">
-            Join law firms who have already automated parts of their practice. We'll architect and deploy your customized AI system completely risk-free—if it doesn't deliver measurable value to your firm, you pay nothing. Schedule a consultation today.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button asChild size="lg" className="h-16 px-10 bg-gradient-to-br from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 border-none text-white text-xl font-bold shadow-xl shadow-purple-500/30 hover:shadow-2xl hover:shadow-purple-500/50 transition-all rounded-xl w-full sm:w-auto">
-              <Link to="/book-a-demo">Book a Demo</Link>
-            </Button>
-          </div>
-        </div>
-
         {/* Features Row */}
         <div className="py-24 bg-slate-50" id="features">
           <div className="container mx-auto px-6 max-w-7xl">

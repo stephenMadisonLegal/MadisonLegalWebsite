@@ -336,30 +336,16 @@ function DemoLogin({ onSuccess }) {
                     </button>
 
                     {/* Request Demo link */}
-                    <p
+                    <div
                         style={{
                             marginTop: "1.5rem",
                             textAlign: "center",
                             fontSize: "0.875rem",
                             color: "#64748b",
-                            margin: "1.5rem 0 0",
                         }}
                     >
-                        Don't have a login?{" "}
-                        <Link
-                            to="/book-a-demo"
-                            style={{
-                                color: "#d97706",
-                                fontWeight: 600,
-                                textDecoration: "none",
-                                transition: "color 0.2s",
-                            }}
-                            onMouseEnter={(e) => (e.target.style.color = "#b45309")}
-                            onMouseLeave={(e) => (e.target.style.color = "#d97706")}
-                        >
-                            Request a demo here
-                        </Link>
-                    </p>
+                        Enter your credentials to access the demo workflows.
+                    </div>
                 </form>
             </div>
 
